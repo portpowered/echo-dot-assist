@@ -226,6 +226,12 @@ install only with a valid signature. The whole model, including what it does not
 - [DEVELOPMENT.md](DEVELOPMENT.md): how it works, building, tests, contributing.
 - [docs/](docs/): what was found taking the Echo apart.
 
+## Related
+
+- [Port OS Echo](https://github.com/portpowered/portos-echo) runs ChatGPT Live on a rooted Echo Show.
+- [Port OS](https://portoperatingsystem.com/), from the same makers, links ChatGPT, Claude and Grok to your devices
+  through a hosted [smart home MCP server](https://portoperatingsystem.com/smart-home-mcp/).
+
 ## Licence
 
 [MIT](LICENSE), for everything written here. `src/third_party/` keeps its own licences, stated in each file: monocypher
